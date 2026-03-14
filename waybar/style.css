@@ -1,0 +1,131 @@
+/* * Nord Theme Palette 
+ * Background: #2e3440 (Polar Night)
+ * Text: #d8dee9 (Snow Storm)
+ * Blue: #81a1c1 (Frost)
+ * Green: #a3be8c (Aurora)
+ * Red: #bf616a (Aurora)
+ * Yellow: #ebcb8b (Aurora)
+ * Purple: #b48ead (Aurora)
+ */
+
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #2e3440; /* Nord Dark Background */
+    border-bottom: 2px solid #3b4252;
+    color: #d8dee9;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+/* --- MODULE CONTAINERS --- */
+#niri-workspaces,
+#wlr-taskbar,
+#clock,
+#memory,
+#pulseaudio,
+#bluetooth,
+#cpu,
+#battery,
+#network,
+#backlight,
+#tray {
+    background-color: #3b4252; /* Slightly lighter than bar bg */
+    padding: 0 10px;
+    margin: 4px 2px;
+    border-radius: 4px;
+    color: #d8dee9;
+}
+
+/* --- WORKSPACES --- */
+#niri-workspaces button {
+    padding: 0 5px;
+    background-color: transparent;
+    color: #d8dee9;
+}
+
+#niri-workspaces button.active {
+    color: #81a1c1; /* Nord Blue for active workspace */
+}
+
+#taskbar button {
+	padding: 0 5px;
+	background-color: transparent;
+	border-radius: 4px;
+}
+
+#taskbar button.active {
+	background-color: #434c5e;
+	border-bottom: 2px solid #81a1c1;
+}
+
+#taskbar button.hover {
+	background-color: #4c566a;
+}
+
+/* --- SPECIFIC MODULE COLORS (Nord Accents) --- */
+
+#clock {
+    color: #88c0d0; /* Frost Blue */
+    font-weight: bold;
+}
+
+#memory {
+    color: #b48ead; /* Purple */
+}
+
+#cpu {
+    color: #bf616a; /* Red */
+}
+
+#battery {
+    color: #a3be8c; /* Green */
+}
+
+#battery.charging, #battery.plugged {
+    color: #ebcb8b; /* Yellow */
+}
+
+#battery.critical:not(.charging) {
+    background-color: #bf616a;
+    color: #2e3440;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#network {
+    color: #81a1c1; /* Blue */
+}
+
+#pulseaudio {
+    color: #ebcb8b; /* Yellow */
+}
+
+#bluetooth {
+    color: #5e81ac; /* Dark Blue */
+}
+
+#backlight {
+	color: #88c0d0;
+}
+
+#tray {
+    background-color: #2e3440;
+}
+
+/* Blinking Animation for Critical Battery */
+@keyframes blink {
+    to {
+        background-color: #d8dee9;
+        color: #bf616a;
+    }
+}
