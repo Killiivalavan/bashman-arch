@@ -1,0 +1,17 @@
+anchor=top-right
+default-timeout=5000
+width=350
+max-visible=5
+
+# --- Font and Color ---
+font=sans-serif 10
+background-color=#333333CC
+text-color=#FFFFFF
+border-size=2
+border-color=#4C7899FF
+border-radius=10
+
+# --- Critical Notifications ---
+[urgency=critical]
+background-color=#AA0000FF
+default-timeout=0

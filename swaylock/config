@@ -1,0 +1,34 @@
+screenshot
+clock
+
+#Lockscreen image effects
+effect-blur=10x3
+effect-vignette=0.5:0.5
+
+#Password ring styles 
+#Idle state
+inside-color=00000000
+line-color=00000000
+ring-color=88c0d0
+separator-color=d8dee9
+
+#Typing state
+key-hl-color=81a1c1
+
+#Verifying state
+ring-ver-color=ebcb8b
+inside-ver-color=ebcb8b33
+text-ver-color=d8dee9
+
+#Wrong password state
+ring-wrong-color=bf616a
+inside-wrong-color=bf616a33
+text-wrong-color=d8dee9
+
+#Clear/Backspace state
+ring-clear-color=d08770
+inside-clear-color=d0877033
+text-clear-color=d8dee9
+
+#Indicator visible at all times
+indicator-idle-visible
